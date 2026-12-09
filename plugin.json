@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-nohang",
+  "displayName": "AGY NoHang",
+  "version": "1.0.0",
+  "description": "Helps prevent and detect Google Antigravity Working/Thinking hangs via chunked file edits (~100-120 lines), native-tool rules, and a cross-platform watchdog.",
+  "author": {
+    "name": "Spolzer",
+    "url": "https://github.com/SpolzerMod"
+  },
+  "homepage": "https://github.com/SpolzerMod/agy-nohang",
+  "repository": "https://github.com/SpolzerMod/agy-nohang"
+}
